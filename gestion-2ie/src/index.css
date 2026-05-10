@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #120010;
+  color: #f8e6ee;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Bootstrap dark overrides */
+.table-dark { background-color: #1e0018 !important; }
+.card { background: rgba(255,255,255,0.04); border: 1px solid rgba(233,30,99,0.15); }
+.form-control {
+  background: rgba(233,30,99,0.06);
+  border: 1px solid rgba(233,30,99,0.2);
+  color: #f8e6ee;
+}
+.form-control:focus {
+  background: rgba(233,30,99,0.1);
+  border-color: rgba(233,30,99,0.6);
+  color: #f8e6ee;
+  box-shadow: 0 0 0 3px rgba(233,30,99,0.14);
+}
+.form-control::placeholder { color: rgba(255,192,203,0.25); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(233,30,99,0.3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(233,30,99,0.5); }
+
+h1, h2, h3 { color: #f8e6ee; }
+a { color: #e91e63; }
